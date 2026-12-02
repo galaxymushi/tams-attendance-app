@@ -1,0 +1,10 @@
+.vercel
+.env*
+
+node_modules
+.next
+.tams-pgdata
+.vercel
+.env*
+*.tsbuildinfo
+tsconfig.tsbuildinfo
